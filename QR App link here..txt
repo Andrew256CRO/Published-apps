@@ -1,0 +1,4 @@
+QR App link here.
+Made with Flutter + Dart.
+
+https://play.google.com/store/apps/details?id=app.andreiboclaci.AdFreeQR
